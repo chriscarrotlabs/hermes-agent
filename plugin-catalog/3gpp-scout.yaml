@@ -1,0 +1,21 @@
+name: 3gpp-scout
+title: 3GPP Scout
+repo: https://github.com/carrotlabsai/3gpp-scout-mcp
+sha: d9b6424e6c15e4ca611f2a6a9f2139b8cd16b714
+subdir: hermes
+version: "1.0.0"
+description: "Search 3GPP mobile standards from Hermes: specifications (TS and TR, Rel-15 through Rel-21), meeting contributions (TDocs), meeting decisions and company positions, with spec number, version, clause and an official 3GPP link on every excerpt. 3GPP Scout's hosted MCP server (Streamable HTTP at https://api.3gppscout.com/mcp/) plus one skill. Disclosure: hosted-only connector with no local code; Hermes signs in with OAuth 2.1 (PKCE, dynamic client registration) through `hermes mcp login 3gpp-scout` and stores the token. Questions and tool arguments go to api.3gppscout.com and count against the user's Scout request limit (free plan, no card). Most tools only read; the follow tools change the user's own followed topics, and the server is declared trust: untrusted, so Hermes asks before each write-capable call. The tool set is served by the remote server at runtime and is not covered by the pinned sha."
+maintainer: Carrot Labs AI
+tier: community
+category: tools
+docs_url: https://3gppscout.com/mcp/?src=hermes-catalog
+requires_hermes: ">=1.0.0"
+readme: true
+platforms: []
+known_issues:
+  - "Run `hermes mcp login 3gpp-scout` once after enabling; until then 3GPP Scout's tools are unavailable."
+capabilities:
+  provides_tools: []
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []
